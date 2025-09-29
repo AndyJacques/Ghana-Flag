@@ -1,0 +1,42 @@
+h1{
+    color:white ;
+}span{
+    color: #c11f2b;
+}
+body{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.bitch{
+    position:  relative;
+}
+.itch{
+    background-color: white;
+    height: 200px;
+    width: 600px;
+}
+.green{
+ position: absolute;
+ top: 75px;
+ left: 100px;
+}
+.jack{
+    background-color: #c11f2b;
+    width: 250px;
+    height: 125px;
+border-radius: 200px 200px 0 0;
+}
+.jachi{
+    background-color: white;
+    width: 250px ;
+height: 125px ;
+border-radius: 0 0 200px 200px;
+}
+.john{
+background-color: #c11f2b;
+height: 200px;
+width: 600px;
+}
